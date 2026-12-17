@@ -107,3 +107,23 @@ h2 {
     margin: 0;
     color: gray;
 }
+
+.quote {
+    padding: 100px 280px;
+}
+
+.quote p:first-of-type {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    margin: 0;
+}
+
+.quote p:nth-of-type(2) {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1F2937;
+    margin: 0;
+    text-align: right;
+}
